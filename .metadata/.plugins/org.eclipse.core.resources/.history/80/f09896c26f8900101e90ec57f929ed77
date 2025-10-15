@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>HTML/CSS/JSP 정리</title>
+</head>
+<body>
+<header> HTML/CSS/JSP 정리 </header>
+주석 사용법(단축키)
+ctrl + shift + /
+
+제목 태그(Heading)
+<h1>가장 크고 굵은 "<h1>"<h1>
+
+
+
+</body>
+</html>

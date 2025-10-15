@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script type="text/javascript">
+	function ckeck(){
+		alert(myform.id.value)
+		if(myform.id.value == ""){
+		 	alert("id 누락")
+		 	return false
+		 	/* 누락이 되면 false리턴  */
+		}
+		if(myform.pw.value ==""){
+			alert("pw 누락")
+		 	return false
+		 
+		}
+		if(myform.pw.value.length<3 || myform.pw.value.length>5){
+			alert("비밀번호는 3~5자리만 가능합니다.")
+			return false
+		}
+		if(isNaN (myform.pw.value)){ 
+			//isNaN (myform.pw.value = 123 false
+			//isNaN (myform.pw.value = qwe true	
+			alert("숫자만 입력하세요") 	
+			return false
+		}
+
+		len = myform.song.length
+		alter("song len : " + len)
+	}
+</script>
+</head>
+<body>
+	<form name = "myform" action = "result.jsp">
+		<p>
+			<span>아이디</span>
+			<input type ="text" name = "id">
+		</p>
+		
+		<p>
+			<span>비밀번호</span>
+			<input type ="text" name = "pw">
+		</p>
+		
+				<p>
+		가장 좋아하는 노래 선택<br>
+		<input type = "radio" name = "song" value ="좋은날">좋은날<br>
+		<input type = "radio" name = "song" value ="단발머리">단발머리<br>
+		<input type = "radio" name = "song" value ="광화문연가">광화문연가<br>
+		<input type = "radio" name = "song" value ="희망사항">좋은날<br>
+		</p>>
+		
+		
+		<p>
+			<input type ="submit" value = "전송" onClick = "ckeck()">
+		</p>
+		
+	
+	</form>
+</body>
+</html>

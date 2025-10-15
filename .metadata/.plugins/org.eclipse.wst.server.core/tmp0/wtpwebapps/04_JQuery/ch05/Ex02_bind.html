@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Ex02_bind.html</title>
+	<script type="text/javascript"  src="../js/jquery.js"></script>
+	<script type="text/javascript">
+	$(function(){
+		cnt = 0;
+		// bind : 묶다. 엮어주다. 이어주다
+		$('img').bind({ // 두개의 이벤트를 묶어줌
+			'mouseover' : function(){ // 마우스 올릴때
+				$('img').attr('src', "../images/but2.gif")
+				cnt++;
+				if(cnt==5)
+					$('img').unbind();
+			},
+			mouseout : function(){ // 마우스를 내릴때
+				$('img').attr('src', "../images/but1.gif")
+				cnt++;
+				if(cnt==5)
+					$('img').unbind();
+			}
+		})	
+	})
+	</script>
+</head>
+<body>
+	<img src="../images/but1.gif">
+</body>
+</html>
+
+

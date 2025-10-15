@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="EUC-KR">
+<title>첫번째 예제</title>
+</head>
+<body>
+	첫번째 예제 <br>
+	<h1>Html1</h1><br>
+	<h2>Html2</h2><br><br>
+	<h6>Html3</h6>
+	
+	<b>b태그</b>
+</body>
+</html>
+<!-- 태그 -->

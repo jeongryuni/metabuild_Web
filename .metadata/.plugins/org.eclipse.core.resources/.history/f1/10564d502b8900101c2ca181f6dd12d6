@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<!-- 
+테이블 만들기 
+<tr> 생성할 때마다 한줄씩 생성
+cellspacig : 셀과 셀 사이 간격
+cellpadding : 셀 안에 공백생성
+align : 가운데 정렬
+
+색상코드 rgb값 16진수 > 10진수 표현 FF :255
+-->
+	<table border="1" width="400" height="300" bordercolor="red"
+		cellspacing="10" , cellpadding="10" align = "center" bgcolor = "pink">
+		<tr bgcolor ="#ffc7c6">
+			<td bgcolor = "#FFE400" >1</td>
+			<td>2</td>
+			<td>3</td>
+		</tr>
+
+		<tr>
+			<td>4</td>
+			<td>5</td>
+			<td>6</td>
+		</tr>
+
+	</table>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+
+<script type="text/javascript">
+	function openWindow(){
+		/* alert(1); */
+		my = window.open('Ex01_popup.html','pop','width=300,height=400');
+	}
+	
+	function closeWindow(){
+		alert(1);
+		my.close();  // () 붙여야 실행됨
+	}
+</script>
+
+<body>
+	안녕하세요
+	<input type="button" value="창 열기" onClick="openWindow()">
+	<input type="button" value="창 닫기" onClick="closeWindow()">
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+
+<style>
+	table{
+		width : 800px;
+		height : 500px;
+		text-align : center;
+		margin : auto;
+		border-collapse: collapse;
+		}
+	table th{
+		background-color : #fab2ba;
+		border : 1px solid #d5d1cd;
+
+	}
+	
+	tr, td{
+		background-color: #fff7f2;
+		border : 1px solid #d5d1cd;
+		}
+
+</style>
+
+<script type="text/javascript" src="../js/jquery.js"></script>
+<script type="text/javascript">
+
+	document.write("<table>")	
+	for(i=2 ;i<10; i++){
+		document.write("<th>")
+		document.write( i +"단")
+		document.write("</th>")
+	}
+	
+	for(i=1; i<10; i++){
+		document.write("<tr>")
+		for(j=2; j<10; j++){
+			document.write("<td>")
+			document.write(j + " X " + i + " = " + i*j)
+			document.write("</td>")
+		}
+	}	
+	document.write("</table>")
+</script>
+
+</head>
+<body>
+</body>
+</html>

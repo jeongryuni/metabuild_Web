@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script type="text/javascript">
+	document.write(Math.max(10,20,2,5,3,65) + "<br>");	//65
+	document.write(Math.round(1.8989) + "<br>");	// 2
+	document.write(Math.floor(1.8989) + "<br>");	// 1
+	document.write(parseInt(1.8989) + "<br>");	// 1
+	document.write(Math.ceil(1.8989) + "<br>");		// 2
+	document.write(Math.random() + "<br>");		// 2
+	
+	str = "오늘은 즐거운 금요일입니다."
+	document.write(str.length + "<br>")
+	document.write(str.charAt(1)+ "<br>")
+	document.write(str.indexOf("즐거운") + "<br>")
+	document.write(str.indexOf("가") + "<br>")
+	
+	
+</script>
+
+</head>
+<body>
+
+</body>
+</html>

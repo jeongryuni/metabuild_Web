@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Ex05_ajax.html</title>
+	<style type="text/css">
+		div {
+			width: 200px;  height: 300px;
+			margin: 3px;  float: left;
+		}
+		
+	</style>
+	<script type="text/javascript" src="../js/jquery.js" ></script>
+	<script type="text/javascript">
+	// 화면의 일부분만 변경
+	$(function () {
+    $('#menu1').click(function (e) {
+         // a 태그 기본 동작 방지
+        $.ajax({
+            url: "menu.html",
+            dataType: "html",
+            success: function (data) {
+                $('#message1').html("성공<br>" + data);
+            },
+            error: function () {
+                alert("실패");
+            }
+        });
+    });
+    $('#menu2').click(function (e){
+    	$.ajax({
+    	   	url : "menu.html",
+        	dataType : "html",
+        	success:function(data){
+        		$('#message2').html($(data).find('li')); // 성공했을때 객체로 만들어서 함수를 적용하여 자손출력
+        	},
+        	error:function(){
+        		alert('실패');
+        	}
+    	})
+    });
+});
+		
+		
+	</script>
+</head>
+<body>
+
+<!-- clear:left 를 이용해서 div를 왼쪽에 붙여출력 되는걸 막아 아래쪽에 출력됨. -->
+	<div>
+		<a href="#" id="menu1">메뉴 보기 1</a><p>
+		<span id="message1"></span>
+	</div>
+	<div>
+		<a href="#" id="menu2">메뉴 보기 2</a><p>
+		<span id="message2"></span>
+	</div>	
+	<div style="clear:left"> 
+		<h3>ajax 예제입니다.</h3>
+	</div>
+</body>
+</html>
+
+
+
+
+

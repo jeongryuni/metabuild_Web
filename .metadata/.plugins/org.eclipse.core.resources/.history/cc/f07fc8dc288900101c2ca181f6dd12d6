@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<!-- 
+문단 나누기 <div> 
+<nav> 메뉴 표현
+-->
+
+	<header>
+		<h1>iframe 사용하기</h1>
+
+		<nav>
+			<ul>
+				<li><a href="https://www.naver.com">네이버</a></li>
+				<li><a href="Ex02.html">Ex02</a></li>
+				<li><a href="https://www.daum.net" target ="mainframe">다음</a></li>
+			</ul>
+		</nav>
+
+		<section>
+			<iframe width="80%" height="400" src="Ex01.html" name = "mainframe"></iframe>
+		</section>
+	</header>
+
+</body>
+</html>
+
+

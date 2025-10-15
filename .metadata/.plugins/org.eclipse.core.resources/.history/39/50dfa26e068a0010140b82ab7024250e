@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script type="text/javascript">
+	function ckeck(){
+		if(myform.id.value == ""){
+		 	alert("id 누락")
+		 	return false
+		 	/* 누락이 되면 false리턴  */
+		}
+		if(myform.pw.value ==""){
+			alert("pw 누락")
+		 	return false
+		 
+		}
+		if(myform.pw.value.length<3 || myform.pw.value.length>5){
+			alert("비밀번호는 3~5자리만 가능합니다.")
+			return false
+		}
+		if(isNaN (myform.pw.value)){ 
+			//isNaN (myform.pw.value = 123 false
+			//isNaN (myform.pw.value = qwe true	
+			alert("숫자만 입력하세요") 	
+			return false
+		}
+
+		
+		// 라디오 버튼 : song
+		len = myform.song.length
+		alter("song len : " + len)
+		// song이 4개면 4개의 배열이 자동생성
+		// flag변수에 false를 담아 for문
+		flag = false;
+		for(i=0; i<len; i++){
+			if(myform.song[i].checked){
+				flag = true
+				break;
+			}
+		}
+		if(flag == false){
+			alter("노래 하나는 선택해야 합니다.")
+			return false
+		}
+		
+		
+		// 체크박스 : movie
+		flag = false;
+		for(i=0; i<len; i++){
+			if(myform.movie[i].checked){
+				flag2 = true
+				break;
+			}
+		}
+		if(flag == false){
+			alter("영화 하나는 선택해야 합니다.")
+			return false
+		}
+	}
+</script>
+</head>
+<body>
+	<form name="myform" action="result.jsp">
+		<p>
+			<span>아이디</span> <input type="text" name="id">
+		</p>
+
+		<p>
+			<span>비밀번호</span> <input type="text" name="pw">
+		</p>
+
+		<p>
+			가장 좋아하는 노래 선택<br> 
+			<input type="radio" name="song" value="좋은날">좋은날<br>
+			<input type="radio" name="song" value="단발머리">단발머리<br> 
+			<input type="radio" name="song" value="광화문연가">광화문연가<br> 
+			<input type="radio" name="song" value="희망사항">좋은날<br>
+		</p>
+		
+		
+		<p>
+            가장 좋아하는 영화 선택하세요.
+            <input type = "checkbox" name="movie" value="오징어게임">오징어게임<br>
+            <input type = "checkbox" name="movie" value="국제시장">국제시장<br>
+            <input type = "checkbox" name="movie" value="스타워즈">스타워즈<br>
+            <input type = "checkbox" name="movie" value="케데헌">케데헌<br>
+        </p>
+
+
+		<p>
+			<input type="submit" value="전송" onClick="ckeck()">
+		</p>
+
+	</form>
+</body>
+</html>

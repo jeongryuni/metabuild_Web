@@ -1,0 +1,11 @@
+INDEX VERSION 1.4+C:\Web_ljr\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+616862274.index
+3186439974.index
+2132267209.index
+3976409411.index
+3037059821.index
+3693917660.index
+1559508336.index
+924077635.index
+2086468905.index
+3188444707.index

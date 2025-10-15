@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<!-- 입력 받고 싶을때 form 사용 -->
+	<h1>예약 문의</h1>
+	
+	<form>
+	<p>
+		<label>작성자</label>
+		<input name = "userName" type="text"> 
+	</p>
+	</form>
+</body>
+</html>

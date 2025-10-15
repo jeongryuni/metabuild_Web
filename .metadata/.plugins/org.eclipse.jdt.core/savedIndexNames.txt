@@ -1,0 +1,7 @@
+INDEX VERSION 1.131+C:\Web_ljr\.metadata\.plugins\org.eclipse.jdt.core
+616862274.index
+2086468905.index
+3413725848.index
+1865797976.index
+924077635.index
+3037059821.index

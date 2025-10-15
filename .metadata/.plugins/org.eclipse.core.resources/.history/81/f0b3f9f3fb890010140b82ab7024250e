@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script type="text/javascript">
+	document.write(Math.max(10,20,2,5,3,65) + "<br>");
+	document.write(Math.round(1.8989) + "<br>");
+	document.write(Math.floor(1.8989) + "<br>");
+	
+	
+</script>
+
+</head>
+<body>
+
+</body>
+</html>

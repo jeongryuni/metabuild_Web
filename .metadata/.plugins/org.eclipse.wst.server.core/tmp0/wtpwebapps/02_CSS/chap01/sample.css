@@ -1,0 +1,12 @@
+@charset "EUC-KR";
+body{
+	background-color : #000000;
+	margine-top : 100px;
+}
+
+h1{
+	color : #8923a2;
+	font-size:40px;
+	test-align : center;
+	
+}

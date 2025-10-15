@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+
+<!-- 이벤트처리 할떄 on이 붙음 -->
+<!-- 팝업창으로 Ex01_popup.html의 이미지가 뜸 -->
+<!-- window. <- 새로운 브라우저 창을 띄우는것 -->
+<!-- window(연결할 파일명, 팝업창 이름, 창의속성(크기) -->
+<body onLoad ="window.open('Ex01_popup.html','pop','width=300 height=400')">
+안녕하세요
+</body>
+</html>

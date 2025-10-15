@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<!-- 입력 받고 싶을때 form 사용 
+		입력할것이 있다면 form안에 작성하기
+-->
+	<h1>예약 문의</h1>
+
+	<form>
+		<p>
+			<label>작성자</label> <input name="userName" type="text">
+		</p>
+		
+		<p>
+			<label>비밀번호</label> <input name="userPw" type="password">
+		</p>
+	</form>
+</body>
+</html>

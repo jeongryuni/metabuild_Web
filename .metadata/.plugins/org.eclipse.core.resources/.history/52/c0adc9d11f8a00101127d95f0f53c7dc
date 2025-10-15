@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>엘리먼트의 어트리뷰트 값을 가져오고, 설정하기</title>
+	<style>
+		body{
+			text-align:center;
+			margin:0px auto;
+		} 
+		img {
+			padding: 20px;
+		}
+		
+		div {
+			color: blue;
+			font-size: 30px
+		}
+		#abc{
+			background:yellow;
+		}
+	</style>
+	<script type="text/javascript" src="../js/jquery.js"></script>
+	<script type="text/javascript">
+	$(document).ready(function(){
+		// document영역에 준비가 되었을때 이미지 출력
+		// 첫번째 이미지
+		$('img:eq(0)').attr("src", "./../images/im0.jpg")
+						.attr('title','귀여운 강아지')
+						.attr('alt', 'puppy')
+						.css('border', '3px solid red')
+		
+		$('img:eq(1)').attr({
+						src : "./../images/im1.jpg",
+						title : '귀여운강아지2',
+						alt : 'puppy2'
+						})	
+						.css({
+							"border" : '5px double blue',
+							 padding : "20px"
+						})
+						
+						
+		$('#btn1').click(function(){
+			// 버튼 클릭시 0번 이미지 타이틀삭제
+			$('img:eq(0)').removeAttr('title') 
+			$('img:eq(0)').css('border', '6px dashed green')		
+		})
+		// append 추가
+		// 작업대상 객체로 만들고 함수적용, alt속성 가져와서 div span에 추가
+		$('div span').append($('img:eq(0)').attr('alt'))
+	});
+	
+	</script>
+</head>
+<body>
+		<img /> <img /> 
+		<div>
+			<B> 어트리뷰트 연습</B><br>
+			<span></span>
+		</div>
+		<br>
+		<button id="btn1">어트리뷰트 값 제거하기</button>
+</body>
+</html>

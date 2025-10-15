@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script type="text/javascript">
+		kor = prompt("국어 점수 입력 : ")
+		eng = prompt("영어 점수 입력 : ")
+		math = prompt("수학 점수 입력 : ")
+		
+		document.write(
+					 "국어 :" +kor + "<br>"
+					+"영어 :" +eng+ "<br>"
+					+"수학 :"+ math + "<br><br>"
+					 );
+		document.write(("합계 :" + eval(kor +"+"+ eng +"+"+ math))+"<br>")
+		document.write(("평균 :" + eval(kor +"+"+ eng +"+"+ math)/"3")+"<br><br>") 
+		
+		avg = eval(kor +"+"+ eng +"+"+ math)/"3"
+		
+		document.write("학점&nbsp&nbsp:&nbsp&nbsp")
+		if(avg>="90"){
+			document.write("A")
+		}
+		else if(avg>="80"){
+			document.write("B")
+		}
+		else if(avg>="70"){
+			document.write("C")
+		}
+		else if(avg>="60"){
+			document.write("D")
+		}
+		else{
+			document.write("F")
+		}
+		
+		document.write("<br>")
+		
+		
+		
+		document.write("학점&nbsp&nbsp:&nbsp&nbsp")
+		switch(true){
+		case avg>="90":
+			document.write("A")
+			break;
+		case avg>="80":
+			document.write("B")
+			break;
+		case avg>="70":
+			document.write("C")
+			break;
+		case avg>="60":
+			document.write("D")
+			break;
+		default: 
+			"F"
+		}
+		
+					
+	</script>
+
+</head>
+<body>
+
+
+</body>
+</html>

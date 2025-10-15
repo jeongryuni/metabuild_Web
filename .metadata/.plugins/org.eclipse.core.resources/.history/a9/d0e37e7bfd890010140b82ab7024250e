@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+
+<!-- 이벤트처리 할떄 on이 붙음 -->
+<!-- 팝업창으로 Ex01_popup.html의 이미지가 뜸 -->
+<body onLoad ="window.open('Ex01_popup.html','pop','width=300 height=400')">
+안녕하세요
+</body>
+</html>

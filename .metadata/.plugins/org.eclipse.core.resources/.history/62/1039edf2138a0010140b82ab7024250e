@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script type="text/javascript">
+	
+	function check(){
+		// 정규표현식
+		// form을 생성하면 form의 인덱스 자동생성
+		var msg = document.forms[0].code.value;
+		// alert(msg)
+		
+		regex = /\d{3} /; // 패턴생성 : 10진수 3개넣기
+		if(msg.search(regex) == -1){
+			alert("잘못된 형식")	
+		}else{
+			alert("올바른 형식")
+		}
+	}
+
+</script>
+
+
+</head>
+<body>
+		<form>
+				<input type = "text" name = "code">
+				<input type = "button" value ="클릭" onClick = "check()">
+		</form>
+
+</body>
+</html>

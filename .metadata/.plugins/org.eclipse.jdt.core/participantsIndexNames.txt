@@ -1,0 +1,9 @@
+INDEX VERSION 1.131
+C:\Web_ljr\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\901678948.index
+\04_JQuery\src\main\java
+C:\Web_ljr\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\279217226.index
+\03_JavaScript\src\main\java
+C:\Web_ljr\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3976409411.index
+\04_JQuery\src\main\java
+C:\Web_ljr\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1955891711.index
+\01_HTML\src\main\java

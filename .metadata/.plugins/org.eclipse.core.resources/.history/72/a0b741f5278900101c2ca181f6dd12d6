@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<!-- 
+문단 나누기 <div> 
+<nav> 메뉴 표현
+-->
+
+	<header>
+		<h1>iframe 사용하기</h1>
+
+		<nav>
+			<ul>
+				<li> <a href= httsp://naver.com>네이버</a></li>
+				<li></li>
+				<li></li>
+			</ul>
+		</nav>
+	</header>
+
+</body>
+</html>
+
+

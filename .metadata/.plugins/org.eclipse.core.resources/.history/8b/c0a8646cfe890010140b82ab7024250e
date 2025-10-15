@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+
+<script type="text/javascript">
+	function openwindow(){
+		/* alert(1); */
+		my = window.open('Ex01_popup.html','pop','width=300 height=400')
+	}
+	
+	function closeWindow(){
+		alert(1);
+		my.close
+	}
+</script>
+
+
+<!-- 이벤트처리 할떄 on이 붙음 -->
+<!-- 팝업창으로 Ex01_popup.html의 이미지가 뜸 -->
+<body>
+		<!-- window(연결할 파일명, 팝업창 이름, 창의속성(크기) -->
+
+		안녕하세요
+		<input type="button" value="창 열기" onClick="openwindow()">
+		<input type="button" value="창 닫기" onClick="closeWindow()">
+
+
+</body>
+</html>

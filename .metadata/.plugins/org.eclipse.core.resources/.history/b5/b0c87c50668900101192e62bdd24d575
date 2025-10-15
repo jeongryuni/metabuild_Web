@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script type="text/javascript">
+	su = prompt("정수를 입력하세요");
+	document.write("su :" + su + "<br>") /* 확인 누르면 su에 입력한 문자열, 취소누르면 null */
+	documnet.write(typeof(su)+"<br>"); // "123"
+	dpcument.write(su+1)
+</script>
+
+</head>
+<body>
+	
+</body>
+</html>

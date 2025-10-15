@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<ul>
+		<!-- a태그에 href는 필수 -->
+		<li><a href="#one">네이버</a></li>
+		<li><a href="#two">메타빌드</a></li>
+		<li><a href="#three">Ex02.html</a></li>
+	</ul>
+	<a href="https://www.daum.net">
+		 <img src="./images/cafe3.jpg"
+			height="800" width="200">
+	</a>
+	<br>
+	<h1>apple</h1>
+	<h2>grape</h2>
+	<h3>banana</h3>
+	
+	
+	<!-- 맨 위로 이동할땐 # -->
+	<a href ="#">맨 위로 이동하기</a>
+</body>
+</html>

@@ -1,0 +1,58 @@
+
+9월 04, 2025 12:04:26.76 NEW SESSION
+9월 04, 2025 12:04:26.76 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 04, 2025 12:04:26.80 I0000 00:00:1756955066.074888     888 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 04, 2025 12:04:26.134 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 04, 2025 12:04:26.253 [26204:8296:0904/120426.253:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+9월 04, 2025 12:13:12.937 [26204:3480:0904/121312.937:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 1 rejected by interface blink.mojom.WidgetHost
+9월 04, 2025 12:17:48.684 [26204:3480:0904/121748.684:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 1 rejected by interface blink.mojom.WidgetHost
+
+9월 04, 2025 14:37:50.244 NEW SESSION
+9월 04, 2025 14:37:50.244 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 04, 2025 14:37:50.250 I0000 00:00:1756964270.244278   17668 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 04, 2025 14:37:50.312 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 04, 2025 14:37:50.385 [1740:10700:0904/143750.385:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 14:38:14.559 [1740:10700:0904/143814.558:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 14:39:00.838 [1740:10700:0904/143900.838:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 14:40:50.283 [1740:10700:0904/144050.283:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 14:41:16.368 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 04, 2025 14:41:16.369 I0000 00:00:1756964476.368470   11456 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 04, 2025 14:41:16.434 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 04, 2025 14:41:16.575 [17676:23136:0904/144116.575:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 14:41:39.93 [17676:23136:0904/144139.092:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+9월 04, 2025 16:47:40.45 [17676:5752:0904/164740.045:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 1 rejected by interface blink.mojom.WidgetHost
+9월 04, 2025 16:47:40.46 [17676:5752:0904/164740.045:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 1 rejected by interface blink.mojom.WidgetHost
+9월 04, 2025 17:57:35.774 [17676:5752:0904/175735.773:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 1 rejected by interface blink.mojom.WidgetHost
+9월 04, 2025 17:57:35.777 [17676:5752:0904/175735.777:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 1 rejected by interface blink.mojom.WidgetHost
+9월 04, 2025 17:59:22.539 [17676:5752:0904/175922.539:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 1 rejected by interface blink.mojom.WidgetHost
+9월 04, 2025 17:59:22.539 [17676:5752:0904/175922.539:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 1 rejected by interface blink.mojom.WidgetHost
+
+9월 05, 2025 14:53:23.718 NEW SESSION
+9월 05, 2025 14:53:23.718 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 14:53:23.719 I0000 00:00:1757051603.717651   21872 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 14:53:23.939 [24844:8528:0905/145323.938:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+9월 05, 2025 14:53:24.07 [24844:11204:0905/145324.007:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 14:53:24.802 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 14:53:42.669 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 14:53:42.669 I0000 00:00:1757051622.669983   12136 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 14:53:42.736 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 14:53:42.821 [9592:22952:0905/145342.820:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 14:58:31.226 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 14:58:31.226 I0000 00:00:1757051911.226749    8368 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 14:58:31.286 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 14:58:31.392 [14780:17816:0905/145831.392:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+
+9월 08, 2025 10:36:59.608 NEW SESSION
+9월 08, 2025 10:36:59.608 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 08, 2025 10:36:59.609 I0000 00:00:1757295419.607261    8384 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 08, 2025 10:36:59.609 [20752:22032:0908/103659.609:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 08, 2025 10:36:59.638 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 08, 2025 10:37:27.830 [20752:22032:0908/103727.830:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 08, 2025 10:37:49.533 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 08, 2025 10:37:49.535 I0000 00:00:1757295469.534443   18616 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 08, 2025 10:37:49.598 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 08, 2025 10:37:49.687 [6200:25968:0908/103749.687:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 08, 2025 10:44:45.412 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 08, 2025 10:44:45.412 I0000 00:00:1757295885.412672   20888 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 08, 2025 10:44:45.484 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 08, 2025 10:44:45.589 [18976:6580:0908/104445.589:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT

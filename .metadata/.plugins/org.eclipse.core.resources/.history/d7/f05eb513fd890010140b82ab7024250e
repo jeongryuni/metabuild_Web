@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+
+<!-- 이벤트처리 할떄 on이 붙음 -->
+<body onLoad ="window.open()">
+
+</body>
+</html>

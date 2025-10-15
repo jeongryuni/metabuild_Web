@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script type="text/javascript">
+	su = prompt("정수를 입력하세요");
+	document.write("su :" + su + "<br>") /* 확인 누르면 su에 입력한 문자열, 취소누르면 null */
+	document.write(typeof(su)+"<br>"); 
+	document.write(su + 1 + "<br>");
+	document.write(parseInt(su) + 1 + "<br>");
+	document.write(Number(su) + 1 + "<br>");
+	document.write((+su) + 1 + "<br>");
+	document.write(eval(su) + 1 + "<br><br>");
+	
+	document.write("소수점 계산 : 1.73 + 1<br>");
+	document.write(parseInt("1.73") + 1 + "<br>"); /* parseInt : 정수만 가져옴 */
+	document.write(Number("1.73") + 1 + "<br>"); /* 숫자로 변환 (정수/실수 모두 가능) */
+	document.write(+"1.73"+ 1 + "<br>");
+	document.write(eval("1.73") + 1 + "<br><br>");
+	
+	document.write("연산식 계산 3+5<br>")
+	document.write(parseInt("3+5") + 1 + "<br>"); /* 문자열 앞에서 정수 부분 "3"만 읽음 */
+	document.write(Number("3+5") + 1 + "<br>"); /*NaN*/
+	document.write(+"3+5"+ 1 + "<br>");		/* NaN */
+	document.write(eval("3+5") + 1 + "<br>"); /* 9 */
+</script>
+
+</head>
+<body>
+	
+</body>
+</html>

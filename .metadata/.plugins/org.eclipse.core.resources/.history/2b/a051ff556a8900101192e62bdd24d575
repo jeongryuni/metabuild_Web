@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+	<script type="text/javascript">
+		eval(kor) = prompt("국어 점수 입력 : ");
+		eval(eng) = prompt("영어 점수 입력 : ");
+		eval(math) = prompt("수학 점수 입력 : ");
+		
+		document.write(
+					 "국어 :" +kor + "<br>"
+					+"영어 :" +eng+ "<br>"
+					+"수학 :"+ math + "<br>"
+					 );
+		document.write("합계 :" + kor + eng + math);
+		
+					
+	</script>
+
+</head>
+<body>
+
+
+</body>
+</html>

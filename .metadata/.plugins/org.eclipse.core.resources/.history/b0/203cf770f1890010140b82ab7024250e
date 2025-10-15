@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script type="text/javascript">
+	function input(){
+		kor = prompt("국어점수는?")
+		eng = Number(prompt("영어점수는?"))
+		math = +prompt("수학점수는?")
+		
+		kor = Number(kor)
+		
+		sum = kor + eng + math
+		avg = sum / 3
+		
+		document.write("국어 :" + kor + "<br>")
+		document.write("영어 :" + eng + "<br>")
+		document.write("수학 :" + math + "<br>")
+		document.write("합계 :" + sum + "<br>")
+		document.write("평균 :" + avg + "<br>")
+
+	}
+
+</script>
+</head>
+<body onLoad ="input()">
+
+
+</body>
+</html>

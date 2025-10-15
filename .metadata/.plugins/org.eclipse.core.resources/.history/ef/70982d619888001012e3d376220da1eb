@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+		<h1>이미지 삽입하기</h1>
+		<!-- 
+		alt : 없는 이미지를 대신해서 나오는 값 
+		title : 이미지에 마우스를 갖다대면 뜨는 설명
+		-->
+		<img 
+		src = "./images/book.jpg"
+		alt = "책이미지"
+		title = "book.jpg"
+		border = "10"
+		></img> <!-- .은 현재위치 -->
+</body>
+</html>

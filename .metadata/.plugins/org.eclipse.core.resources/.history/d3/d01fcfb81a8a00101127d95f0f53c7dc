@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex01_element.html</title>
+<style type="text/css">
+    .spotlight{
+        background-color: yellow;
+    }
+    .redText{
+        color: red;
+    }
+    .largeText{
+        font-size: 30pt;
+    }
+</style>
+
+
+<script type="text/javascript" src="../js/jquery.js"></script>
+<script type="text/javascript">
+    $(document).ready(function(){ //document영역을 ready적용
+    	$('span').addClass('spotlight') //span태그 $로 객체형성 .addClass 메서드로 호출
+    	$('div').addClass('redText')
+    	$('simpletext1')
+    });
+</script>
+</head>
+<body>
+	<span id="simpletext1" >simple</span> 
+	<div class="simpletext1">jQuery</div>
+	<span id="simpletext2">basic</span>
+	<div id="simpletext3">example</div>
+
+	<hr>
+	
+	<div>
+		<em>Hello!</em> 
+		<em>jQuery</em> 
+		<em>forever</em>
+	</div>
+	
+	<span> 
+		<em>Good Bye!</em> 
+		<em>javascript</em>
+	</span>
+
+</body>
+</html>
+
